@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Deny by default: no network, no files outside the sandbox container. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <!-- The one exception: read-only access to the config file (not its folder). -->
+    <key>com.apple.security.temporary-exception.files.home-relative-path.read-only</key>
+    <array>
+        <string>/.config/vol-limit/config</string>
+    </array>
+</dict>
+</plist>
