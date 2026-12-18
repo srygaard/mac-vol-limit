@@ -1,0 +1,12 @@
+# vol-limit configuration. Changes apply as soon as the file is saved.
+# https://github.com/srygaard/mac-vol-limit
+
+# Output device name, or any part of it (case-insensitive). Every matching
+# output device is capped.
+device_name = *
+
+# Volume cap, as an integer percentage from 0 to 100. 100 means no limit.
+max = 100
+
+# Log attach, detach and clamp events (true or false).
+verbose = false
